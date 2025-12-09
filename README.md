@@ -26,29 +26,28 @@ Este proyecto es ideal para aprender:
 ## 🏗 Arquitectura del Sistema
 
 
-┌────────────────────┐
-│ Token.sol (ERC20)  │
-│ - mint(to, amount) │
-└──────────┬─────────┘
-│
+
+Token.sol (ERC20)  
+ - mint(to, amount) 
+
+
 │ Mint de tokens
 │ por compra
 ▼
-┌────────────────────┐
-│ Marketplace.sol    │
-│ - addProduct       │
-│ - buyProduct       │
-│ - calcularDescuento|
-│ - historialCompras │
-└──────────┬─────────┘
+
+ Marketplace.sol    
+ - addProduct       
+ - buyProduct       
+ - calcularDescuento
+ - historialCompras 
+ 
 │
 │ Enviar Ether
 ▼
-┌────────────────────┐
-│ Vendor.sol         │
-│ - receive() payable│
-│ - withdraw()       │
-└────────────────────┘
+
+ Vendor.sol         
+ - receive() payable
+ - withdraw()       
 
 
 ---
