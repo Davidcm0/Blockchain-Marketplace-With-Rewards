@@ -30,10 +30,7 @@ Este proyecto es ideal para aprender:
 Token.sol (ERC20)  
  - mint(to, amount) 
 
-
-│ Mint de tokens
-│ por compra
-▼
+│ Mint de tokens por compra
 
  Marketplace.sol    
  - addProduct       
@@ -41,14 +38,11 @@ Token.sol (ERC20)
  - calcularDescuento
  - historialCompras 
  
-│
 │ Enviar Ether
-▼
 
  Vendor.sol         
  - receive() payable
  - withdraw()       
-
 
 ---
 
